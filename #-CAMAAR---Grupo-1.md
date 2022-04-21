@@ -1,4 +1,4 @@
-Sistema para avaliação de atividades acadêmicas remotas do CIC
+**Sistema para avaliação de atividades acadêmicas remotas do CIC**
 
 # Extrair dados das turmas do SIGAA
 
@@ -24,22 +24,15 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 - Equipe do projeto - Ana Clara, Camila Frealdo, Caio Otávio, Eduardo Lemos, José Roberto
 
 ### Issues do Projeto:
+
 - Criar tabela de visualização de turmas já cadastradas no CAMAAR
-  - Pontos: 2
 - Criar API de importação de alunos, turmas e matérias do SIGAA
-  - Pontos: 5
 - Criar API de busca de dados básicos das turmas no scrapper
-  - Pontos: 5
 - Criar endpoint de importar dados do sigaa no backend
-  - Pontos: 3
-- Criar endpoint de buscar turmas do sigaa no backend
-  - Pontos: 3
+- Criar endpoint de buscar turmas do sigaa no backend ([referenciado na issue 8](https://github.com/CPeluti/CAMAAR/wiki/Issue-8))
 - Criar botão de importar os dados selecionados da tabela
-  - Pontos: 2
 - Criar página de importação e visualização de dados
-  - Pontos: 2
 - Criar botão de buscar turma e criar tabela para mostrar o resultado da busca
-  - Pontos: 2
 
 ## Roles:
 ### Scrum Master:
