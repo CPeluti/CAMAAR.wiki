@@ -1,1 +1,1 @@
-Foi criado o botão de importar dados selecionados da tabela.
+Foi criado o botão de importar os dados que estão selecionados da tabela.
