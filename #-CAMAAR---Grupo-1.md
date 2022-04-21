@@ -1,4 +1,3 @@
-# CAMAAR
 Sistema para avaliação de atividades acadêmicas remotas do CIC
 
 # Extrair dados das turmas do SIGAA
