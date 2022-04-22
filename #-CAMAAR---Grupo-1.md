@@ -1,27 +1,10 @@
 **Sistema para avaliação de atividades acadêmicas remotas do CIC**
 
-# Extrair dados das turmas do SIGAA
-
-- Eu como Administrador
-- Quero extrair do SIGAA dados relativos às turmas do CIC no semestre corrente
-- A fim de visualizar quais dados serão importados na base de dados do sistema
-
-# Importar dados do SIGAA
-
-- Eu como Administrador
-- Quero visualizar no CAMAAR os dados extraídos do SIGAA relativos às turmas do CIC no semestre corrente
-- E então selecionar as turmas que desejo importar
-- A fim de importar as turmas selecionadas para a base de dados do sistema
-
+## **Grupo Responsável por extrair e importar dados do SIGAA**
 ## Objetivo do projeto:
 - Possibilitar que as turmas correntes do SIGAA sejam extraídas
 - Possibilitar que as turmas selecionadas a partir da extração sejam importadas na base de dados
 - Permitir que seja visualizado quais turmas já foram importadas no sistema
-
-### Stackholders
-- Patrocinadora - Genaina
-- Cliente - Marcus Vinícius Lamar
-- Equipe do projeto - Ana Clara, Camila Frealdo, Caio Otávio, Eduardo Lemos, José Roberto
 
 ### Issues do Projeto:
 
