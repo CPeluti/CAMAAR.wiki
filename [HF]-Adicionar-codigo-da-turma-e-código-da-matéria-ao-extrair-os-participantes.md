@@ -3,4 +3,4 @@ Ao extrair participantes de mais de uma turma, era confuso diferenciar quais alu
 
 Autores: José Roberto Interaminense Soares
 
-Reviewers: Caio Otávio Peluti Alencar
+Reviewers: Eduardo Lemos Rocha
