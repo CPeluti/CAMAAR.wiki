@@ -2,4 +2,4 @@ Foi criado o botão de importar os dados que estão selecionados da tabela. [Ref
 
 Autor: Caio Peluti
 
-Reviewers:
+Reviewers: Eduardo Lemos Rocha
