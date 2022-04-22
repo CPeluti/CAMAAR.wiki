@@ -1,6 +1,6 @@
 **Wiki**
 
-* [HOME](https://github.com/CPeluti/CAMAAR/wiki/CAMAAR---Grupo-1)
+* [HOME](https://github.com/CPeluti/CAMAAR/wiki)
 
 **Issues**
 
