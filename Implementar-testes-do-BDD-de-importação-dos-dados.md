@@ -1,4 +1,4 @@
-** Descrição
+##  Descrição
 Implementar testes do BDD de importação dos dados
 
 Autores: Eduardo Lemos Rocha
