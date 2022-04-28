@@ -17,3 +17,5 @@
 
 * [Clicar no botão Eleições](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Clicar-no-bot%C3%A3o-de-elei%C3%A7%C3%B5es)
 * [Adicionar codigo da turma e código da matéria ao extrair os participantes](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Adicionar-codigo-da-turma-e-c%C3%B3digo-da-mat%C3%A9ria-ao-extrair-os-participantes)
+
+**Em andamento**
