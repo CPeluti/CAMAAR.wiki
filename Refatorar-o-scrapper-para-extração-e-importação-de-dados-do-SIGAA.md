@@ -4,3 +4,4 @@ Para o scrapper ser utilizado no CAMAAR é necessário que ele seja refatorado p
 
 Autores: Caio Otávio Peluti Alencar
 
+Reviewers: Eduardo Lemos Rocha
