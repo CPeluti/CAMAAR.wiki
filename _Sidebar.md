@@ -11,6 +11,9 @@
 * [Criar endpoint de importar dados do sigaa no backend](https://github.com/CPeluti/CAMAAR/wiki/Criar-endpoint-de-importar-dados-do-sigaa-no-backend)
 * [Criar endpoint de buscar turmas do sigaa no backend](https://github.com/CPeluti/CAMAAR/wiki/Criar-endpoint-de-buscar-turmas-do-sigaa-no-backend)
 * [Criar botão de buscar turma e tabela para mostrar o resultado da busca](https://github.com/CPeluti/CAMAAR/wiki/Criar-bot%C3%A3o-de-buscar-turma-e--tabela-para-mostrar-o-resultado-da-busca)
+
+* [Criar página de importação e visualização de dados](https://github.com/CPeluti/CAMAAR/wiki/Criar-p%C3%A1gina-de-importa%C3%A7%C3%A3o-e-visualiza%C3%A7%C3%A3o-de-dados)
+
 * [Criar botão de importar dados selecionados na tabela](https://github.com/CPeluti/CAMAAR/wiki/Criar-bot%C3%A3o-de-importar-dados-selecionados-na-tabela)
 
 **HotFixes**
