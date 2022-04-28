@@ -30,6 +30,6 @@
 
 **Em andamento**
 
-* [Implementar testes do BDD de importação dos dados] (https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-do-BDD-de-importa%C3%A7%C3%A3o-dos-dados)
-* [Implementar testes unitários do search no backend] (https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unit%C3%A1rios-do-search-no-backend)
-* [Implementar testes unitarios do import no backend) (https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unitarios-do-import-no-backend)
+* [Implementar testes do BDD de importação dos dados](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-do-BDD-de-importa%C3%A7%C3%A3o-dos-dados)
+* [Implementar testes unitários do search no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unit%C3%A1rios-do-search-no-backend)
+* [Implementar testes unitarios do import no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unitarios-do-import-no-backend)
