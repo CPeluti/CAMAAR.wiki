@@ -5,6 +5,7 @@
 **Epics**
 
 * [Refatorar o scrapper para extração e importação de dados do SIGAA](https://github.com/CPeluti/CAMAAR/wiki/Refatorar-o-scrapper-para-extra%C3%A7%C3%A3o-e-importa%C3%A7%C3%A3o-de-dados-do-SIGAA)
+* [Criar o Frontend e Backend de extração e importação de dados do SIGAA no CAMAAR](https://github.com/CPeluti/CAMAAR/wiki/Criar-o-Frontend-e-Backend-de-extra%C3%A7%C3%A3o-e-importa%C3%A7%C3%A3o-de-dados-do-SIGAA-no-CAMAAR)
 
 
 **Issues**
