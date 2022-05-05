@@ -1,5 +1,5 @@
 ## Descrição
-Consistiu em utilizar a gema RubyCritic. [Referenciado na Issue 4](https://github.com/CPeluti/CAMAAR/issues/4)
+Consistiu em utilizar a gema RubyCritic, para análise de complexidade do código.. [Referenciado na Issue 45](https://github.com/CPeluti/CAMAAR/issues/45)
 
-Autor: 
-Reviewers:
+Autor: xxxxxxxxxx
+Reviewers:xxxxxxxxxxxx
