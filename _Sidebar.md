@@ -6,7 +6,7 @@
 
 * [Refatorar o scrapper para extração e importação de dados do SIGAA](https://github.com/CPeluti/CAMAAR/wiki/Refatorar-o-scrapper-para-extra%C3%A7%C3%A3o-e-importa%C3%A7%C3%A3o-de-dados-do-SIGAA)
 * [Criar o Frontend e Backend de extração e importação de dados do SIGAA no CAMAAR](https://github.com/CPeluti/CAMAAR/wiki/Criar-o-Frontend-e-Backend-de-extra%C3%A7%C3%A3o-e-importa%C3%A7%C3%A3o-de-dados-do-SIGAA-no-CAMAAR)
-
+* [Refatorar backend e implementar débitos técnicos restantes](https://github.com/CPeluti/CAMAAR/wiki/Refatorar-backend-e-implementar-d%C3%A9bitos-t%C3%A9cnicos-restantes)
 
 **Issues**
 
@@ -22,6 +22,12 @@
 * [Implementar testes do BDD de importação dos dados](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-do-BDD-de-importa%C3%A7%C3%A3o-dos-dados)
 * [Implementar testes unitários do search no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unit%C3%A1rios-do-search-no-backend)
 * [Implementar testes unitarios do import no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unitarios-do-import-no-backend)
+* [Refatorar lógica de cadastro no bd dos controllers](https://github.com/CPeluti/CAMAAR/wiki/Refatorar-l%C3%B3gica-de-cadastro-no-bd-dos-controllers)
+* [Análise da Complexidade ciclomática](https://github.com/CPeluti/CAMAAR/wiki/An%C3%A1lise-da-Complexidade-ciclom%C3%A1tica-%5BICEBOX%5D)
+* [ABC Score](https://github.com/CPeluti/CAMAAR/wiki/ABC-Score)
+* [Cobertura dos testes (RSpec)](https://github.com/CPeluti/CAMAAR/wiki/Cobertura-dos-testes-(RSpec))
+* [Documentação do código com RDoc](https://github.com/CPeluti/CAMAAR/wiki/Documenta%C3%A7%C3%A3o-do-c%C3%B3digo-utilizando-RDoc)
+
 
 **HotFixes**
 * [Clicar no botão Eleições](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Clicar-no-bot%C3%A3o-de-elei%C3%A7%C3%B5es)
