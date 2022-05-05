@@ -19,17 +19,14 @@
 * [Criar página de importação e visualização de dados](https://github.com/CPeluti/CAMAAR/wiki/Criar-p%C3%A1gina-de-importa%C3%A7%C3%A3o-e-visualiza%C3%A7%C3%A3o-de-dados)
 * [Criar botão de importar dados selecionados na tabela](https://github.com/CPeluti/CAMAAR/wiki/Criar-bot%C3%A3o-de-importar-dados-selecionados-na-tabela)
 * [Implementar os testes BDD](https://github.com/CPeluti/CAMAAR/wiki/Implementar-os-testes-BDD)
+* [Implementar testes do BDD de importação dos dados](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-do-BDD-de-importa%C3%A7%C3%A3o-dos-dados)
+* [Implementar testes unitários do search no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unit%C3%A1rios-do-search-no-backend)
+* [Implementar testes unitarios do import no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unitarios-do-import-no-backend)
 
 **HotFixes**
-
 * [Clicar no botão Eleições](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Clicar-no-bot%C3%A3o-de-elei%C3%A7%C3%B5es)
 * [Adicionar codigo da turma e código da matéria ao extrair os participantes](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Adicionar-codigo-da-turma-e-c%C3%B3digo-da-mat%C3%A9ria-ao-extrair-os-participantes)
 * [Controller do scrapper precisa guardar no BD os dados extraídos do sigaa](https://github.com/CPeluti/CAMAAR/wiki/Controller-do-scrapper-precisa-guardar-no-BD-os-dados-extra%C3%ADdos-do-sigaa)
 * [Corrigir o backend para cadastrar turmas somente quando for importar do SIGAA](https://github.com/CPeluti/CAMAAR/wiki/%5BHF%5D-Corrigir-o-backend-para-cadastrar-turmas-somente-quando-for-importar-do-SIGAA)
 
 
-**Em andamento**
-
-* [Implementar testes do BDD de importação dos dados](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-do-BDD-de-importa%C3%A7%C3%A3o-dos-dados)
-* [Implementar testes unitários do search no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unit%C3%A1rios-do-search-no-backend)
-* [Implementar testes unitarios do import no backend](https://github.com/CPeluti/CAMAAR/wiki/Implementar-testes-unitarios-do-import-no-backend)
